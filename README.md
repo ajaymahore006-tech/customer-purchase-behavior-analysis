@@ -1,59 +1,113 @@
-📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+# Customer Behavior Analysis
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+## 📌 Project Overview
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+This project demonstrates an end-to-end data analytics workflow designed to transform raw customer data into actionable business insights. The objective is to simulate a real-world business intelligence process by combining data preparation, SQL-based analysis, and interactive visualization techniques.
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+### Key Objectives
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+* **Data Preparation & Exploratory Data Analysis (Python):** Clean, transform, and explore customer data to identify patterns and ensure data quality.
+* **Business Analysis (SQL):** Perform SQL-based analysis to evaluate customer behavior, purchasing trends, loyalty patterns, and key business drivers.
+* **Interactive Dashboarding (Power BI):** Develop a dynamic Power BI dashboard to visualize customer insights and support data-driven decision-making.
+* **Reporting & Presentation:** Summarize findings, recommendations, and business insights through a comprehensive report and presentation.
 
-Project Workflow
+---
 
-🛠️ How to Use This Project
-Clone the repository
+## 🛠️ Tech Stack
 
-git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-cd customer-trends-data-analysis-SQL-Python-PowerBI
-Open Customer_Shopping_Behavior_Analysis.ipynb notebook
+* Python
+* Pandas
+* NumPy
+* MySQL
+* SQL
+* Power BI
+* Jupyter Notebook
 
-This file contains:
+---
 
-Data Import
+## 📂 Project Workflow
 
-Data exploration
+### 1. Data Preparation
 
-Data cleaning
+* Import and explore the dataset
+* Perform data cleaning and preprocessing
+* Handle missing values and data inconsistencies
 
-Connection to SQL Database
+### 2. Database Integration
 
-Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server
+* Create a SQL database
+* Connect Python to MySQL
+* Load cleaned data into the database
 
-Create a database in SQL
+### 3. SQL Analysis
 
-Run Python code to load data into SQL database
+* Execute SQL queries to answer key business questions
+* Analyze customer segments and purchasing behavior
+* Identify trends, loyalty indicators, and revenue drivers
 
-Open customer_behavior_sql_queries.sql
+### 4. Power BI Dashboard
 
-Answer Business Questions using SQL Queries
+* Connect Power BI to the SQL database
+* Build interactive visualizations and KPI dashboards
+* Present customer insights and performance metrics
 
-Connect the SQL Database to Power BI
+### 5. Reporting & Presentation
 
-Open customer_behavior_dashboard.pbix
+* Document findings and recommendations
+* Create a business presentation summarizing key insights
+* Communicate actionable strategies for decision-makers
 
-Create interactive dashboard in Power BI
+---
 
-Create Project Report and Presentation
+## 🚀 How to Run
 
-Create project report
+1. Clone the repository:
 
-Build presentation deck using Gamma AI
+   ```bash
+   git clone <repository-url>
+   ```
 
-Follow along with the YouTube video for full walkthrough. 👨‍💼
+2. Install required dependencies:
 
-📜 License
-MIT — feel free to fork, star, and use in your portfolio.
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-👨‍💻 The Author
-Ajay Mahore
+3. Configure your database connection.
+
+4. Run the Python notebook/scripts for data cleaning and loading.
+
+5. Execute SQL queries from:
+
+   ```
+   customer_behavior_sql_queries.sql
+   ```
+
+6. Open the Power BI dashboard:
+
+   ```
+   customer_behavior_dashboard.pbix
+   ```
+
+---
+
+## 📊 Project Deliverables
+
+* Data Cleaning & EDA Notebook
+* SQL Database & Analysis Queries
+* Power BI Dashboard
+* Business Report
+* Presentation Deck
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Ajay Mahore**
+
